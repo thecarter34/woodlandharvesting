@@ -1,7 +1,14 @@
 ---
-slug: woodland_harvesting
+workflow: v1
+name: Woodland Harvesting
+type: prospect
 status: MOCKED
-last_touched: 2026-11-10
+next: 'Mockup built in site/; no pitch drafted - decide: pitch or drop'
+blocker: none
+last_touched: '2026-11-10'
+repo: /workspace/clients/woodland_harvesting
+deploy: —
+slug: woodland_harvesting
 ---
 
 # Woodland Harvesting — client record
